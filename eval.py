@@ -1,10 +1,14 @@
+import os
 import json
 from pathlib import Path
 import numpy as np
 from PIL import Image
 import tensorflow as tf
 
-DATASET = Path.home() / "Downloads/dataset mesin learning/Garbage classification/Garbage classification"
+DATASET = Path(os.environ.get(
+    "TRASHNET_DIR",
+    str(Path.home() / "Downloads/dataset mesin learning/Garbage classification/Garbage classification"),
+))
 MODEL_PATH = Path("models/mobilenetv2_trashnet.keras")
 CLASSES_PATH = Path("models/classes.json")
 
