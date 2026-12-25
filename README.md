@@ -36,3 +36,9 @@ set variabel lingkungan TRASHNET_DIR ke folder induk yang berisi subfolder kelas
 - eval.py — evaluasi pada seluruh dataset, menghasilkan confusion_matrix.csv
 - models/mobilenetv2_trashnet.keras — model (input 128x128 RGB)
 - models/classes.json — urutan label
+
+## Demo
+
+Aplikasi: https://trashnet-mobilenetv2-mvrpenebyvxzw8ws476pts.streamlit.app
+
+Catatan: aplikasi tidur setelah periode idle; pembukaan pertama dapat memerlukan ~30-60 detik.
